@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Texts &amp; Publications — Kai Philip Trausenegger</title>
+  <meta name="description" content="Selected texts, writing, and press coverage featuring Kai Philip Trausenegger.">
+  <meta name="author" content="Kai Philip Trausenegger">
+  <link rel="canonical" href="https://kaiphiliptrausenegger.com/texts&amp;publications.html" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Texts &amp; Publications — Kai Philip Trausenegger">
+  <meta property="og:description" content="Selected texts, writing, and press coverage featuring Kai Philip Trausenegger.">
+  <meta property="og:url" content="https://kaiphiliptrausenegger.com/texts&amp;publications.html">
+  <meta property="og:site_name" content="Kai Philip Trausenegger">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "url": "https://kaiphiliptrausenegger.com/texts&publications.html",
+    "name": "Texts & Publications — Kai Philip Trausenegger",
+    "isPartOf": { "@id": "https://kaiphiliptrausenegger.com/#website" },
+    "about": { "@id": "https://kaiphiliptrausenegger.com/#person" }
+  }
+  </script>
+  <style>
+    body {
+      font-size: 15px;
+      line-height: 1.6;
+      max-width: 900px;
+      margin: 40px left;
+      padding: 50px;
+      background-color: #fff;
+      color: #000;
+    }
+
+    nav {
+      margin-bottom: 20px;
+    }
+
+    nav a {
+      color: #0000ee;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    h1,
+    h2 {
+      font-size: 16px;
+      font-weight: bold;
+      margin-top: 30px;
+      border-bottom: 1px solid #000;
+      padding-bottom: 5px;
+      text-transform: uppercase;
+    }
+
+    .entry {
+      margin-bottom: 15px;
+    }
+
+    .date {
+      font-weight: bold;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #000;
+      margin: 20px 0;
+    }
+
+    .mobile-break {
+      display: none;
+    }
+
+    /* ── Handwriting annotation ── */
+    .handwriting-annotation {
+      display: block;
+      margin: 40px auto;
+      max-width: 100%;
+      height: auto;
+      mix-blend-mode: multiply;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="index.html">[ home ]</a>
+  </nav>
+
+  <h1>/kai_philip_trausenegger/<br class="mobile-break">texts&publications.html</h1>
+  <hr>
+
+  <section>
+    <h2>[ SPECULATIVE SPECULUM ]</h2>
+    <div class="entry">
+      <p>
+        Publication as part of the exhibition SPECULATIVE SPECULUM, 2023, co-curated with Livia Klein.<br>
+        Publication design by Laurenz Rosa & Stella Rollny Kucher<br><br>
+        Texts by:<br>
+        Sophie Publig, Noemi Purkrábková, Victor Cos Ortega, Lorenz Homolka<br><br>
+        Participating Artists:<br>
+        Isabelle Andriessen, Andreas Werner, Chin Tsao, Tim Enthoven, Kai Philip Trausenegger, Ado/aptive<br><br>
+        Exhibition Photography: Jorit Aust
+      </p>
+      <style>
+        /* ── PDF Viewer Shell ── */
+        #pdf-viewer-shell {
+          width: 100%;
+          margin-top: 15px;
+          position: relative;
+        }
+
+        /* ── Minimalist Toolbar (Below Viewer) ── */
+        #pdf-toolbar {
+          display: flex;
+          align-items: center;
+          justify-content: flex-start;
+          gap: 6px;
+          padding: 12px 0;
+          background: transparent;
+          user-select: none;
+          font-family: "Times New Roman", Times, serif;
+          font-size: 13px;
+          box-sizing: border-box;
+        }
+
+        #pdf-toolbar button {
+          background: #fff;
+          border: 1px solid #ccc;
+          color: #000;
+          padding: 4px 12px;
+          cursor: pointer;
+          font-family: "Times New Roman", Times, serif;
+          font-size: 13px;
+          font-weight: normal;
+          line-height: 1;
+          transition: background 0.1s;
+        }
+
+        #pdf-toolbar button:hover {
+          background: #f0f0f0;
+          text-decoration: none;
+        }
+
+        #pdf-toolbar button:active {
+          background: #e0e0e0;
+        }
+
+        #pdf-zoom-display {
+          min-width: 40px;
+          text-align: center;
+          color: #000;
+          font-weight: normal;
+          font-family: "Times New Roman", Times, serif;
+          font-size: 13px;
+        }
+
+        /* ── Scroll Container ── */
+        #pdf-viewer-container {
+          width: 100%;
+          height: 78vh;
+          overflow-y: auto;
+          overflow-x: auto;
+          background-color: #fff;
+          padding: 20px 0;
+          box-sizing: border-box;
+          cursor: grab;
+          touch-action: none;
+          border: 1px solid #ccc;
+        }
+
+        #pdf-viewer-container.is-dragging {
+          cursor: grabbing;
+          user-select: none;
+        }
+
+        #pdf-viewer-container::-webkit-scrollbar {
+          width: 6px;
+          height: 6px;
+        }
+
+        #pdf-viewer-container::-webkit-scrollbar-track {
+          background: transparent;
+        }
+
+        #pdf-viewer-container::-webkit-scrollbar-thumb {
+          background-color: rgba(0, 0, 0, 0.35);
+          border-radius: 3px;
+        }
+
+        #pdf-viewer-container::-webkit-scrollbar-thumb:hover {
+          background-color: rgba(0, 0, 0, 0.6);
+        }
+
+        /* ── Pages ── */
+        #pdf-pages-inner {
+          display: inline-block;
+          min-width: 100%;
+          vertical-align: top;
+        }
+
+        .pdf-page-wrapper {
+          background-color: #fff;
+          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12), 0 1px 3px rgba(0, 0, 0, 0.08);
+          position: relative;
+          overflow: hidden;
+          line-height: 0;
+          margin: 0 auto 24px auto;
+          display: block;
+        }
+
+        .pdf-page-wrapper canvas {
+          display: block;
+        }
+
+        .pdf-loading-placeholder {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background: #fafafa;
+          font-family: monospace;
+          font-size: 13px;
+          color: #999;
+          letter-spacing: 1px;
+        }
+
+        @keyframes pdfPulse {
+
+          0%,
+          100% {
+            opacity: 0.4;
+          }
+
+          50% {
+            opacity: 1;
+          }
+        }
+
+        .pdf-loading-placeholder span {
+          animation: pdfPulse 1.5s ease-in-out infinite;
+        }
+
+        #pdf-viewer-status {
+          text-align: center;
+          padding: 12px;
+          font-family: monospace;
+          font-size: 13px;
+          color: #666;
+          letter-spacing: 1px;
+        }
+
+        @media (max-width: 600px) {
+          #pdf-toolbar {
+            padding: 8px 0;
+            font-size: 12px;
+          }
+
+          #pdf-toolbar button {
+            padding: 3px 8px;
+            font-size: 12px;
+          }
+
+          #pdf-viewer-container {
+            padding: 10px 0;
+            height: 70vh;
+          }
+
+          .pdf-page-wrapper {
+            margin-bottom: 16px;
+          }
+        }
+      </style>
+
+      <div id="pdf-viewer-shell">
+        <!-- Scroll area -->
+        <div id="pdf-viewer-container">
+          <div id="pdf-viewer-status"><span style="animation: pdfPulse 1.5s ease-in-out infinite;">[ loading document...
+              ]</span></div>
+          <div id="pdf-pages-inner"></div>
+        </div>
+
+        <!-- Minimalist Toolbar (Below Viewer) -->
+        <div id="pdf-toolbar">
+          <button id="pdf-zoom-out" title="Zoom Out">&minus;</button>
+          <span id="pdf-zoom-display">100%</span>
+          <button id="pdf-zoom-in" title="Zoom In">+</button>
+          <button id="pdf-zoom-fit" title="Fit First Page">fit</button>
+        </div>
+      </div>
+      <p style="margin-top: 10px; font-size: 14px; text-align: center;">
+        <a href="SPECULATIVE-SPECULUM_Publication-1_Medium_compressed.pdf" target="_blank" style="color: blue;">[ Direct
+          Download / Open in Browser ]</a>
+      </p>
+
+      <!-- PDF.js Library -->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+      <script>
+        (function () {
+          var PDF_URL = 'SPECULATIVE-SPECULUM_Publication-1_Medium_compressed.pdf';
+          var pdfjsLib = window['pdfjs-dist/build/pdf'];
+          pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.worker.min.js';
+
+          var container = document.getElementById('pdf-viewer-container');
+          var pagesInner = document.getElementById('pdf-pages-inner');
+          var zoomDisplay = document.getElementById('pdf-zoom-display');
+
+          var pdfDocument = null;
+          var zoomLevel = 1.0;
+          var initialZoom = 1.0;
+          var ZOOM_STEP = 0.25;
+          var ZOOM_MIN = 0.5;
+          var ZOOM_MAX = 3.0;
+          var totalPages = 0;
+          var pageViewports = {};
+          var activeTasks = {}; // pageNum -> { task: renderTask, gen: number }
+          var renderGeneration = 0;
+
+          // Base width = fit-to-width at zoom 1.0
+          function getBasePageWidth() {
+            var isMobile = window.innerWidth <= 600;
+            var cw = container.clientWidth - (isMobile ? 8 : 24);
+            return Math.floor(cw * (isMobile ? 1.0 : 0.96));
+          }
+
+          var maxNativeWidth = 0;
+
+          // Calculate dimensions for any page, keeping native scale proportions relative to the widest page
+          function getPageDisplayDimensions(pageNum) {
+            var nativeVP = pageViewports[pageNum];
+            var refWidth = getBasePageWidth();
+            var scale = (refWidth / (maxNativeWidth || refWidth)) * zoomLevel;
+            return {
+              width: Math.floor(nativeVP.width * scale),
+              height: Math.floor(nativeVP.height * scale)
+            };
+          }
+
+          // ── Load PDF ──
+          pdfjsLib.getDocument(PDF_URL).promise.then(function (pdf) {
+            pdfDocument = pdf;
+            totalPages = pdf.numPages;
+            document.getElementById('pdf-viewer-status').style.display = 'none';
+
+            // First, fetch all page metadata to get native aspect ratios and find the widest page
+            var promises = [];
+            for (var i = 1; i <= totalPages; i++) {
+              promises.push(pdf.getPage(i).then(function (page) {
+                var vp = page.getViewport({ scale: 1 });
+                pageViewports[page.pageNumber] = { width: vp.width, height: vp.height };
+              }));
+            }
+            return Promise.all(promises);
+          }).then(function () {
+            // Find widest page width to use as reference width constraint (prevents horizontal overflow)
+            maxNativeWidth = 0;
+            for (var i = 1; i <= totalPages; i++) {
+              if (pageViewports[i].width > maxNativeWidth) {
+                maxNativeWidth = pageViewports[i].width;
+              }
+            }
+
+            // Calculate initial zoom so first page fits entirely in the viewer
+            var dims = getPageDisplayDimensions(1); // height of first page at zoom 1.0
+            var containerH = container.clientHeight - 40; // subtract padding
+            var isMobile = window.innerWidth <= 600;
+
+            // Only fit vertically on desktop; mobile always starts at fit-to-width (100%)
+            if (!isMobile && dims.height > containerH) {
+              initialZoom = containerH / dims.height;
+              zoomLevel = initialZoom;
+              zoomDisplay.textContent = Math.round(zoomLevel * 100) + '%';
+            } else {
+              initialZoom = 1.0;
+              zoomLevel = 1.0;
+              zoomDisplay.textContent = '100%';
+            }
+
+            // Create page slots
+            for (var i = 1; i <= totalPages; i++) {
+              createPageSlot(i);
+            }
+
+            setupLazyLoading();
+            setupDragToPan();
+            setupTouchHandlers();
+          }).catch(function (error) {
+            console.error('PDF load error:', error);
+            pagesInner.innerHTML = '<div style="padding:40px;text-align:center;font-family:monospace;color:#666;">[ Error loading PDF &mdash; <a href="' + PDF_URL + '" target="_blank" style="color:blue;">click here to download</a> ]</div>';
+          });
+
+          // ── Create placeholder slot ──
+          function createPageSlot(pageNum) {
+            var dims = getPageDisplayDimensions(pageNum);
+
+            var wrapper = document.createElement('div');
+            wrapper.className = 'pdf-page-wrapper';
+            wrapper.setAttribute('data-page', pageNum);
+            wrapper.style.width = dims.width + 'px';
+
+            var ph = document.createElement('div');
+            ph.className = 'pdf-loading-placeholder';
+            ph.style.width = dims.width + 'px';
+            ph.style.height = dims.height + 'px';
+            ph.innerHTML = '<span>[ page ' + pageNum + ' ]</span>';
+            wrapper.appendChild(ph);
+
+            pagesInner.appendChild(wrapper);
+          }
+
+          // ── Lazy loading ──
+          var observer = null;
+          function setupLazyLoading() {
+            if (observer) observer.disconnect();
+            observer = new IntersectionObserver(function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  var pn = parseInt(entry.target.getAttribute('data-page'));
+                  renderPage(pn, entry.target);
+                  observer.unobserve(entry.target);
+                }
+              });
+            }, { root: container, rootMargin: '800px 0px' });
+
+            var wrappers = pagesInner.querySelectorAll('.pdf-page-wrapper');
+            for (var i = 0; i < wrappers.length; i++) {
+              observer.observe(wrappers[i]);
+            }
+          }
+
+          // ── Render page ──
+          function renderPage(pageNum, wrapper) {
+            // If already rendering this page at current generation, do nothing
+            if (activeTasks[pageNum] && activeTasks[pageNum].gen === renderGeneration) {
+              return;
+            }
+
+            // Cancel any in-flight task for this page (from a previous generation or redundant call)
+            if (activeTasks[pageNum] && activeTasks[pageNum].task) {
+              try {
+                activeTasks[pageNum].task.cancel();
+              } catch (e) {}
+              delete activeTasks[pageNum];
+            }
+
+            var currentGen = renderGeneration;
+            activeTasks[pageNum] = { task: null, gen: currentGen };
+
+            pdfDocument.getPage(pageNum).then(function (page) {
+              // Ensure we are still in the same generation and task wasn't overwritten
+              if (renderGeneration !== currentGen) return;
+
+              var dims = getPageDisplayDimensions(pageNum);
+              var dpr = window.devicePixelRatio || 1;
+              var nativeVP = pageViewports[pageNum];
+
+              // Internal scale
+              var scale = (dims.width / nativeVP.width) * dpr;
+              var viewport = page.getViewport({ scale: scale });
+
+              var canvas = document.createElement('canvas');
+              var ctx = canvas.getContext('2d');
+              canvas.width = viewport.width;
+              canvas.height = viewport.height;
+
+              canvas.style.width = dims.width + 'px';
+              canvas.style.height = dims.height + 'px';
+
+              var renderTask = page.render({ canvasContext: ctx, viewport: viewport });
+              if (activeTasks[pageNum] && activeTasks[pageNum].gen === currentGen) {
+                activeTasks[pageNum].task = renderTask;
+              }
+
+              renderTask.promise.then(function () {
+                if (renderGeneration !== currentGen) return;
+                wrapper.innerHTML = '';
+                wrapper.style.width = dims.width + 'px';
+                wrapper.appendChild(canvas);
+                
+                // Only clean up activeTask if it is still the same task/generation
+                if (activeTasks[pageNum] && activeTasks[pageNum].gen === currentGen) {
+                  delete activeTasks[pageNum];
+                }
+              }).catch(function (error) {
+                // If it was cancelled, that's fine. Otherwise, log it and clean up.
+                if (error && error.name === 'RenderingCancelledException') {
+                  return;
+                }
+                console.error('Page render error (page ' + pageNum + '):', error);
+                if (activeTasks[pageNum] && activeTasks[pageNum].gen === currentGen) {
+                  delete activeTasks[pageNum];
+                }
+                // Leave some error indicator in the slot
+                if (wrapper.querySelector('.pdf-loading-placeholder')) {
+                  wrapper.querySelector('.pdf-loading-placeholder').innerHTML = '<span style="color:#d32f2f;">[ Error rendering page ' + pageNum + ' ]</span>';
+                }
+              });
+            }).catch(function (error) {
+              console.error('Get page error (page ' + pageNum + '):', error);
+              if (activeTasks[pageNum] && activeTasks[pageNum].gen === currentGen) {
+                delete activeTasks[pageNum];
+              }
+              if (wrapper.querySelector('.pdf-loading-placeholder')) {
+                wrapper.querySelector('.pdf-loading-placeholder').innerHTML = '<span style="color:#d32f2f;">[ Error loading page ' + pageNum + ' ]</span>';
+              }
+            });
+          }
+
+          // ── Resize pages layout ──
+          function resizeAllPages() {
+            renderGeneration++;
+            for (var pageNum in activeTasks) {
+              if (activeTasks[pageNum] && activeTasks[pageNum].task) {
+                try {
+                  activeTasks[pageNum].task.cancel();
+                } catch (e) {}
+              }
+            }
+            activeTasks = {};
+
+            var wrappers = pagesInner.querySelectorAll('.pdf-page-wrapper');
+            for (var i = 0; i < wrappers.length; i++) {
+              var pn = parseInt(wrappers[i].getAttribute('data-page'));
+              var dims = getPageDisplayDimensions(pn);
+
+              wrappers[i].style.width = dims.width + 'px';
+              var ph = wrappers[i].querySelector('.pdf-loading-placeholder');
+              if (ph) {
+                ph.style.width = dims.width + 'px';
+                ph.style.height = dims.height + 'px';
+              }
+              var cv = wrappers[i].querySelector('canvas');
+              if (cv) {
+                cv.style.width = dims.width + 'px';
+                cv.style.height = dims.height + 'px';
+              }
+            }
+          }
+
+          // ── Zoom controls ──
+          function setZoom(newZoom, focalViewX, focalViewY) {
+            var oldZoom = zoomLevel;
+            zoomLevel = Math.max(ZOOM_MIN, Math.min(ZOOM_MAX, Math.round(newZoom * 100) / 100));
+            zoomDisplay.textContent = Math.round(zoomLevel * 100) + '%';
+            if (oldZoom === zoomLevel) return;
+
+            // Default focal point: center of viewport
+            if (focalViewX === undefined) focalViewX = container.clientWidth / 2;
+            if (focalViewY === undefined) focalViewY = container.clientHeight / 2;
+
+            // Compute focal point within pagesInner (the content that actually scales)
+            var pRect = pagesInner.getBoundingClientRect();
+            var cRect = container.getBoundingClientRect();
+            var focalPiX = cRect.left + focalViewX - pRect.left;
+            var focalPiY = cRect.top + focalViewY - pRect.top;
+
+            // Non-scaling offset from container scroll origin to pagesInner top-left
+            // (container padding + border — stays constant across zoom levels)
+            var offsetX = container.scrollLeft + pRect.left - cRect.left;
+            var offsetY = container.scrollTop + pRect.top - cRect.top;
+
+            var ratio = zoomLevel / oldZoom;
+
+            resizeAllPages();
+
+            // Adjust scroll: the focal point in pagesInner is now at focalPi * ratio
+            container.scrollLeft = offsetX + focalPiX * ratio - focalViewX;
+            container.scrollTop = offsetY + focalPiY * ratio - focalViewY;
+
+            setupLazyLoading();
+          }
+
+          document.getElementById('pdf-zoom-in').addEventListener('click', function () {
+            setZoom(zoomLevel + ZOOM_STEP);
+          });
+          document.getElementById('pdf-zoom-out').addEventListener('click', function () {
+            setZoom(zoomLevel - ZOOM_STEP);
+          });
+          document.getElementById('pdf-zoom-fit').addEventListener('click', function () {
+            setZoom(initialZoom);
+          });
+
+          // ── Keyboard shortcuts ──
+          document.addEventListener('keydown', function (e) {
+            if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+            if (e.key === '+' || e.key === '=') { e.preventDefault(); setZoom(zoomLevel + ZOOM_STEP); }
+            if (e.key === '-' || e.key === '_') { e.preventDefault(); setZoom(zoomLevel - ZOOM_STEP); }
+          });
+
+          // ── Drag to pan ──
+          function setupDragToPan() {
+            var isDragging = false;
+            var startX, startY, scrollLeft, scrollTop;
+
+            container.addEventListener('mousedown', function (e) {
+              if (e.target.tagName === 'A' || e.target.tagName === 'BUTTON') return;
+              isDragging = true;
+              container.classList.add('is-dragging');
+              startX = e.pageX - container.offsetLeft;
+              startY = e.pageY - container.offsetTop;
+              scrollLeft = container.scrollLeft;
+              scrollTop = container.scrollTop;
+              e.preventDefault();
+            });
+
+            container.addEventListener('mousemove', function (e) {
+              if (!isDragging) return;
+              var x = e.pageX - container.offsetLeft;
+              var y = e.pageY - container.offsetTop;
+              container.scrollLeft = scrollLeft - (x - startX);
+              container.scrollTop = scrollTop - (y - startY);
+            });
+
+            container.addEventListener('mouseup', function () {
+              isDragging = false;
+              container.classList.remove('is-dragging');
+            });
+
+            container.addEventListener('mouseleave', function () {
+              isDragging = false;
+              container.classList.remove('is-dragging');
+            });
+
+          }
+
+          // ── Touch handlers: pinch-to-zoom & single-finger pan with momentum ──
+          function setupTouchHandlers() {
+            var isPinching = false;
+            var isPanning = false;
+            var initialPinchDist = 0;
+            var pinchStartZoom = 0;
+            var pinchViewX = 0, pinchViewY = 0;
+            var currentPinchScale = 1;
+
+            // Single-finger pan state
+            var lastTouchX = 0, lastTouchY = 0;
+            var velX = 0, velY = 0;
+            var lastMoveTime = 0;
+            var momentumRAF = null;
+
+            function touchDist(a, b) {
+              var dx = a.clientX - b.clientX, dy = a.clientY - b.clientY;
+              return Math.sqrt(dx * dx + dy * dy);
+            }
+
+            // ── Touch Start ──
+            container.addEventListener('touchstart', function (e) {
+              // Cancel any ongoing momentum scroll
+              if (momentumRAF) { cancelAnimationFrame(momentumRAF); momentumRAF = null; }
+
+              if (e.touches.length === 2) {
+                // Begin pinch-to-zoom
+                isPinching = true;
+                isPanning = false;
+                initialPinchDist = touchDist(e.touches[0], e.touches[1]);
+                pinchStartZoom = zoomLevel;
+
+                var rect = container.getBoundingClientRect();
+                pinchViewX = (e.touches[0].clientX + e.touches[1].clientX) / 2 - rect.left;
+                pinchViewY = (e.touches[0].clientY + e.touches[1].clientY) / 2 - rect.top;
+
+                // Set CSS transform origin relative to pagesInner's own coordinate system
+                var pRect = pagesInner.getBoundingClientRect();
+                var midX = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+                var midY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+                var ox = midX - pRect.left;
+                var oy = midY - pRect.top;
+                pagesInner.style.transformOrigin = ox + 'px ' + oy + 'px';
+                pagesInner.style.willChange = 'transform';
+                e.preventDefault();
+
+              } else if (e.touches.length === 1 && !isPinching) {
+                // Begin single-finger pan
+                isPanning = true;
+                lastTouchX = e.touches[0].clientX;
+                lastTouchY = e.touches[0].clientY;
+                velX = 0; velY = 0;
+                lastMoveTime = Date.now();
+              }
+            }, { passive: false });
+
+            // ── Touch Move ──
+            container.addEventListener('touchmove', function (e) {
+              if (isPinching && e.touches.length >= 2) {
+                e.preventDefault();
+                var d = touchDist(e.touches[0], e.touches[1]);
+                var s = d / initialPinchDist;
+                var candidate = Math.max(ZOOM_MIN, Math.min(ZOOM_MAX, pinchStartZoom * s));
+
+                // Apply GPU-accelerated CSS transform for smooth visual scaling
+                currentPinchScale = candidate / zoomLevel;
+                pagesInner.style.transform = 'scale(' + currentPinchScale + ')';
+
+              } else if (isPanning && e.touches.length === 1 && !isPinching) {
+                e.preventDefault();
+                var tx = e.touches[0].clientX, ty = e.touches[0].clientY;
+                var dx = lastTouchX - tx, dy = lastTouchY - ty;
+
+                container.scrollLeft += dx;
+                container.scrollTop += dy;
+
+                // Track velocity for momentum
+                var now = Date.now(), dt = now - lastMoveTime;
+                if (dt > 0) {
+                  velX = dx / dt * 16; // normalise to ~60 fps frame
+                  velY = dy / dt * 16;
+                }
+                lastTouchX = tx; lastTouchY = ty;
+                lastMoveTime = now;
+              }
+            }, { passive: false });
+
+            // ── Touch End ──
+            container.addEventListener('touchend', function (e) {
+              if (isPinching && e.touches.length < 2) {
+                // Commit the pinch zoom
+                isPinching = false;
+                var finalZoom = zoomLevel * currentPinchScale;
+
+                // Remove CSS transform
+                pagesInner.style.transform = '';
+                pagesInner.style.transformOrigin = '';
+                pagesInner.style.willChange = '';
+                currentPinchScale = 1;
+
+                // Apply real zoom with focal point preservation
+                setZoom(finalZoom, pinchViewX, pinchViewY);
+
+                // If one finger remains, transition to panning
+                if (e.touches.length === 1) {
+                  isPanning = true;
+                  lastTouchX = e.touches[0].clientX;
+                  lastTouchY = e.touches[0].clientY;
+                  velX = 0; velY = 0;
+                  lastMoveTime = Date.now();
+                }
+              } else if (isPanning && e.touches.length === 0) {
+                isPanning = false;
+                // Apply momentum scrolling if finger was moving
+                if (Math.abs(velX) > 0.5 || Math.abs(velY) > 0.5) {
+                  applyMomentum();
+                }
+              }
+            }, { passive: false });
+
+            // ── Touch Cancel (safety reset) ──
+            container.addEventListener('touchcancel', function () {
+              if (isPinching) {
+                pagesInner.style.transform = '';
+                pagesInner.style.transformOrigin = '';
+                pagesInner.style.willChange = '';
+                currentPinchScale = 1;
+              }
+              isPinching = false;
+              isPanning = false;
+              if (momentumRAF) { cancelAnimationFrame(momentumRAF); momentumRAF = null; }
+            });
+
+            // ── Momentum / inertia scrolling ──
+            function applyMomentum() {
+              var lastTime = Date.now();
+              function step() {
+                var now = Date.now();
+                var dt = (now - lastTime) / 1000;
+                lastTime = now;
+
+                if (dt > 0.1) dt = 0.1;
+                if (dt <= 0) {
+                  momentumRAF = requestAnimationFrame(step);
+                  return;
+                }
+
+                // 0.95 friction per 16.67ms (60fps frame duration)
+                var frictionFactor = Math.pow(0.95, dt * 60);
+                velX *= frictionFactor;
+                velY *= frictionFactor;
+
+                container.scrollLeft += velX;
+                container.scrollTop += velY;
+
+                if (Math.abs(velX) > 0.1 || Math.abs(velY) > 0.1) {
+                  momentumRAF = requestAnimationFrame(step);
+                }
+              }
+              momentumRAF = requestAnimationFrame(step);
+            }
+          }
+
+          // ── Window resize ──
+          var resizeTimer;
+          window.addEventListener('resize', function () {
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(function () {
+              if (!pdfDocument) return;
+
+              // 1. Re-calculate initialZoom
+              var oldZoom = zoomLevel;
+              var isMobile = window.innerWidth <= 600;
+
+              var firstPageVP = pageViewports[1];
+              var refWidth = container.clientWidth - (isMobile ? 8 : 24);
+              var scaleAtOne = (refWidth / (maxNativeWidth || refWidth));
+              var firstPageHeightAtOne = firstPageVP.height * scaleAtOne;
+              var containerH = container.clientHeight - 40;
+
+              if (!isMobile && firstPageHeightAtOne > containerH) {
+                initialZoom = containerH / firstPageHeightAtOne;
+              } else {
+                initialZoom = 1.0;
+              }
+
+              // Reset zoom to new initialZoom if it matched exactly before (or 100% on mobile)
+              var targetZoom = zoomLevel;
+              if (oldZoom === initialZoom || (isMobile && oldZoom === 1.0)) {
+                targetZoom = initialZoom;
+              }
+
+              // 2. Preserve focal point (center of viewport)
+              var focalViewX = container.clientWidth / 2;
+              var focalViewY = container.clientHeight / 2;
+
+              var pRect = pagesInner.getBoundingClientRect();
+              var cRect = container.getBoundingClientRect();
+
+              // Normalize relative content coordinates within pagesInner (0 to 1)
+              var relX = pRect.width > 0 ? (cRect.left + focalViewX - pRect.left) / pRect.width : 0.5;
+              var relY = pRect.height > 0 ? (cRect.top + focalViewY - pRect.top) / pRect.height : 0.5;
+
+              zoomLevel = targetZoom;
+              zoomDisplay.textContent = Math.round(zoomLevel * 100) + '%';
+
+              // Resize everything
+              resizeAllPages();
+
+              // Get new bounds of pagesInner
+              pRect = pagesInner.getBoundingClientRect();
+              cRect = container.getBoundingClientRect();
+
+              // Calculate new non-scaling offset
+              var offsetX = container.scrollLeft + pRect.left - cRect.left;
+              var offsetY = container.scrollTop + pRect.top - cRect.top;
+
+              // Restore scroll to keep center aligned
+              container.scrollLeft = offsetX + relX * pRect.width - focalViewX;
+              container.scrollTop = offsetY + relY * pRect.height - focalViewY;
+
+              setupLazyLoading();
+            }, 300);
+          });
+        })();
+      </script>
+    </div>
+  </section>
+
+  <img
+    src="images/handwriting.png"
+    alt="Handwritten note: Architecture / fig. — Wall Abstract — fragment/gesture = boring → more fragmental"
+    class="handwriting-annotation"
+  >
+
+  <section style="margin-top: 60px;">
+    <h2>[ ART BASEL STORIES: Ursula Mayer ]</h2>
+    <div class="entry">
+      In cooperation with Phileas – Austrian Office for Contemporary Art</p>
+
+      <div style="margin-top: 25px; margin-bottom: 25px;">
+        <img
+          src="images/Ursula Mayer, Lotus Eyed Tongue, 2021 Installation view, What Will Survive of Us, Centre for Contemporary Art Ujazdowski Castle, Warsaw Photo Maciej Łandsberg.jpg"
+          alt="Ursula Mayer Installation View"
+          style="max-width: 100%; height: auto; border: 1px solid #000; display: block; margin: 0 auto;">
+      </div>
+
+      <div
+        style="margin-top: 15px; padding: 20px; border-left: 2px solid #000; font-style: italic; background-color: #f9f9f9; line-height: 1.8;">
+        <p>
+        <p>What remains when the powers that keep us in check cease to exist? Ursula Mayer stages a world where
+          definitions, categories, sex, and conventions are stripped of their meaning, giving us carte blanche to
+          reexperience the raw sensation of being human, freed, even briefly, from all societal and systemic boundaries.
+        </p>
+
+        <p>‘But We Loved Her’ read the floor-set neon that gave the artist’s 2013 show at Belvedere 21 its title – a
+          fragment lifted from a banner seen in the crowds at the funeral procession for the former British prime
+          minister Margaret Thatcher. Alongside humming analogue projectors, fabric screens, and photographs referencing
+          the body-machines of the late sculptor Bruno Gironcoli, custom-built metal display structures elevated objects
+          into pseudo-archaeological artifacts. Disembodied garments and fluid glass sculptures appeared as seductive
+          fragments, staged, like the banner text, as the residues of neoliberal indoctrination.</p>
+
+        <p>In other projects, the artist has worked with AI poems written in Sanskrit, holographic digital hearts, and
+          complex, industrial, pump-driven water installations, intertwining machines and living organisms. Witnessing
+          Mayer’s prophetic visions of a posthuman cosmology feels like entering a sci-fi film in the making. Her
+          installations grant us a view behind the scenes, exposing the sets, costumes, and props that place us, the
+          audience, on the other side of the fantasy and underlining our collective entanglement in a system that
+          manages to seduce and exploit us at the same time. How do we live with the ambiguity of writing protest
+          letters on our iPhones, or with the pressure to be productive while making work that critiques
+          over-productivity? Mayer’s practice turns precisely these contradictions into material.</p>
+
+        <p>Whether by working with highly aestheticized transgender performers, who wander the abstract landscapes of
+          Medea (2013) and Atom Spirit (2017), or by deconstructing language to playfully counter Ayn Rand’s objectivist
+          philosophy –Gonda (2012) – Mayer creates a reality where categorization is arbitrary. Instead, she summons a
+          primordial, hyper-fluid state of pure potential that precedes the act of becoming. It is a body of work that
+          appears highly political yet consistently resists the stabilizing language of activism. Instead, it moves
+          toward a spiritual, almost esoteric, dismantling of the world as we know it, asking what might emerge once the
+          old structures finally fall.</p>
+      </div>
+      <p style="margin-top: 15px; font-size: 14px;">
+        <em>Originally published on Art Basel.</em> <br>
+        <a href="https://www.artbasel.com/stories/vienna-creative-scene-kunsthalle-wien-art-writing-programme-of-phileas?lang=en#:~:text=b. 1970"
+          target="_blank" rel="noopener noreferrer" style="color: blue;">[ Read the full article here ]</a>
+      </p>
+    </div>
+  </section>
+
+  <hr>
+  <nav>
+    <a href="index.html">[ home ]</a>
+  </nav>
+
+</body>
+
+</html>

@@ -13,7 +13,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Texts &amp; Publications — Kai Philip Trausenegger">
-  <meta property="og:description" content="Selected texts, writing, and press coverage featuring Kai Philip Trausenegger.">
+  <meta property="og:description"
+    content="Selected texts, writing, and press coverage featuring Kai Philip Trausenegger.">
   <meta property="og:url" content="https://kaiphiliptrausenegger.com/texts&amp;publications.html">
   <meta property="og:site_name" content="Kai Philip Trausenegger">
   <meta name="twitter:card" content="summary">
@@ -115,7 +116,7 @@
         Texts by:<br>
         Sophie Publig, Noemi Purkrábková, Victor Cos Ortega, Lorenz Homolka<br><br>
         Participating Artists:<br>
-        Isabelle Andriessen, Andreas Werner, Chin Tsao, Tim Enthoven, Kai Philip Trausenegger, Ado/aptive<br><br>
+        Isabelle Andriessen, Andreas Werner, Chin Tsao, Tim Enthoven, Kai Philip Trausenegger, adO/Aptive<br><br>
         Exhibition Photography: Jorit Aust
       </p>
       <style>
@@ -454,7 +455,7 @@
             if (activeTasks[pageNum] && activeTasks[pageNum].task) {
               try {
                 activeTasks[pageNum].task.cancel();
-              } catch (e) {}
+              } catch (e) { }
               delete activeTasks[pageNum];
             }
 
@@ -491,7 +492,7 @@
                 wrapper.innerHTML = '';
                 wrapper.style.width = dims.width + 'px';
                 wrapper.appendChild(canvas);
-                
+
                 // Only clean up activeTask if it is still the same task/generation
                 if (activeTasks[pageNum] && activeTasks[pageNum].gen === currentGen) {
                   delete activeTasks[pageNum];
@@ -528,7 +529,7 @@
               if (activeTasks[pageNum] && activeTasks[pageNum].task) {
                 try {
                   activeTasks[pageNum].task.cancel();
-                } catch (e) {}
+                } catch (e) { }
               }
             }
             activeTasks = {};
